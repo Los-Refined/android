@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="los-refined" fetch="https://github.com/Los-Refined" />
+
+  <!-- Los-Refined projects modified for the ROM implementation -->
+  <project path="bionic" name="android_bionic" groups="pdk" remote="los-refined" />
+  <project path="frameworks/base" name="android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="los-refined" />
+  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="los-refined" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="los-refined" />
+  <project path="system/core" name="android_system_core" groups="pdk" remote="los-refined" />
+  <project path="system/sepolicy" name="android_system_sepolicy" groups="pdk" remote="los-refined" />
+  <project path="vendor/lineage" name="android_vendor_lineage" remote="los-refined" />
+</manifest>
